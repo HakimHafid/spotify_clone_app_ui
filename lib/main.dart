@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:spotify_clone_app/constant.dart';
 
 void main() {
   runApp(const SpotifyCloneWidget());
@@ -32,7 +33,7 @@ class SongPlayListScreen extends StatelessWidget {
           ),
         ),
         body: Padding(
-          padding: EdgeInsets.symmetric(horizontal: 12.0, vertical: 4.0),
+          padding: const EdgeInsets.symmetric(horizontal: 12.0, vertical: 4.0),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
@@ -44,8 +45,8 @@ class SongPlayListScreen extends StatelessWidget {
                 ),
               ),
               const SizedBox(height: 16.0),
-              Center(
-                child: const Text(
+              const Center(
+                child: Text(
                   "My Playlist",
                   style: TextStyle(fontSize: 24, fontWeight: FontWeight.bold),
                 ),
@@ -58,11 +59,11 @@ class SongPlayListScreen extends StatelessWidget {
               const SizedBox(height: 14.0),
               Row(
                 children: [
-                  CircleAvatar(
+                  const CircleAvatar(
                     backgroundImage: AssetImage('assets/images/profile.jpg'),
                   ),
                   const SizedBox(width: 8.0),
-                  Text(
+                  const Text(
                     "Kim Hafid",
                     style: TextStyle(
                       fontSize: 18.0,
@@ -74,7 +75,7 @@ class SongPlayListScreen extends StatelessWidget {
               ),
               const SizedBox(height: 8.0),
               Row(
-                children: [
+                children: const [
                   Icon(Icons.language, color: Colors.black),
                   SizedBox(width: 4.0),
                   Text(
@@ -96,7 +97,7 @@ class SongPlayListScreen extends StatelessWidget {
                     padding: const EdgeInsets.all(2.0),
                     decoration: BoxDecoration(
                       border: Border.all(
-                        color: const Color.fromARGB(255, 29, 99, 31),
+                        color: Color.fromARGB(255, 29, 99, 31),
                         width: 2,
                       ),
                       borderRadius: const BorderRadius.all(
@@ -129,11 +130,267 @@ class SongPlayListScreen extends StatelessWidget {
                   const Icon(Icons.play_circle, color: Colors.green, size: 45),
                 ],
               ),
+              const SizedBox(height: 16),
+
+              // Body UI
+              Expanded(
+                child: ListView(
+                  shrinkWrap: true,
+                  children: [
+                    Row(
+                      children: [
+                        Image.asset(
+                          "assets/images/playlists/${SpotifyPlaylistConstants.PlaylistsAssetPath[0]}",
+                          width: 50,
+                          height: 50,
+                        ),
+                        const SizedBox(width: 16.0),
+                        Column(
+                          mainAxisAlignment: MainAxisAlignment.start,
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(
+                              SpotifyPlaylistConstants.playlistSinger[0],
+                              style: const TextStyle(
+                                color: Colors.black,
+                                fontSize: 16.0,
+                              ),
+                            ),
+                            Text(
+                              SpotifyPlaylistConstants.playlistTitle[0],
+                              style: const TextStyle(
+                                color: Colors.black,
+                                fontSize: 16.0,
+                              ),
+                            ),
+                          ],
+                        ),
+                      ],
+                    ),
+                    const SizedBox(height: 16),
+                    Row(
+                      children: [
+                        Image.asset(
+                          "assets/images/playlists/${SpotifyPlaylistConstants.PlaylistsAssetPath[1]}",
+                          width: 50,
+                          height: 50,
+                        ),
+                        const SizedBox(width: 16.0),
+                        Column(
+                          mainAxisAlignment: MainAxisAlignment.start,
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(
+                              SpotifyPlaylistConstants.playlistSinger[1],
+                              style: const TextStyle(
+                                color: Colors.black,
+                                fontSize: 16.0,
+                              ),
+                            ),
+                            Text(
+                              SpotifyPlaylistConstants.playlistTitle[1],
+                              style: const TextStyle(
+                                color: Colors.black,
+                                fontSize: 16.0,
+                              ),
+                            ),
+                          ],
+                        ),
+                      ],
+                    ),
+                    const SizedBox(height: 16),
+                    Row(
+                      children: [
+                        Image.asset(
+                          "assets/images/playlists/${SpotifyPlaylistConstants.PlaylistsAssetPath[2]}",
+                          width: 50,
+                          height: 50,
+                        ),
+                        const SizedBox(width: 16.0),
+                        Column(
+                          mainAxisAlignment: MainAxisAlignment.start,
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(
+                              SpotifyPlaylistConstants.playlistSinger[2],
+                              style: const TextStyle(
+                                color: Colors.black,
+                                fontSize: 16.0,
+                              ),
+                            ),
+                            Text(
+                              SpotifyPlaylistConstants.playlistTitle[2],
+                              style: const TextStyle(
+                                color: Colors.black,
+                                fontSize: 16.0,
+                              ),
+                            ),
+                          ],
+                        ),
+                      ],
+                    ),
+                    const SizedBox(height: 16),
+                    Row(
+                      children: [
+                        Image.asset(
+                          "assets/images/playlists/${SpotifyPlaylistConstants.PlaylistsAssetPath[3]}",
+                          width: 50,
+                          height: 50,
+                        ),
+                        const SizedBox(width: 16.0),
+                        Column(
+                          mainAxisAlignment: MainAxisAlignment.start,
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(
+                              SpotifyPlaylistConstants.playlistSinger[3],
+                              style: const TextStyle(
+                                color: Colors.black,
+                                fontSize: 16.0,
+                              ),
+                            ),
+                            Text(
+                              SpotifyPlaylistConstants.playlistTitle[3],
+                              style: const TextStyle(
+                                color: Colors.black,
+                                fontSize: 16.0,
+                              ),
+                            ),
+                          ],
+                        ),
+                      ],
+                    ),
+                    const SizedBox(height: 16),
+                    Row(
+                      children: [
+                        Image.asset(
+                          "assets/images/playlists/${SpotifyPlaylistConstants.PlaylistsAssetPath[4]}",
+                          width: 50,
+                          height: 50,
+                        ),
+                        const SizedBox(width: 16.0),
+                        Column(
+                          mainAxisAlignment: MainAxisAlignment.start,
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(
+                              SpotifyPlaylistConstants.playlistSinger[4],
+                              style: const TextStyle(
+                                color: Colors.black,
+                                fontSize: 16.0,
+                              ),
+                            ),
+                            Text(
+                              SpotifyPlaylistConstants.playlistTitle[4],
+                              style: const TextStyle(
+                                color: Colors.black,
+                                fontSize: 16.0,
+                              ),
+                            ),
+                          ],
+                        ),
+                      ],
+                    ),
+                    const SizedBox(height: 16),
+                    Row(
+                      children: [
+                        Image.asset(
+                          "assets/images/playlists/${SpotifyPlaylistConstants.PlaylistsAssetPath[5]}",
+                          width: 50,
+                          height: 50,
+                        ),
+                        const SizedBox(width: 16.0),
+                        Column(
+                          mainAxisAlignment: MainAxisAlignment.start,
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(
+                              SpotifyPlaylistConstants.playlistSinger[5],
+                              style: const TextStyle(
+                                color: Colors.black,
+                                fontSize: 16.0,
+                              ),
+                            ),
+                            Text(
+                              SpotifyPlaylistConstants.playlistTitle[5],
+                              style: const TextStyle(
+                                color: Colors.black,
+                                fontSize: 16.0,
+                              ),
+                            ),
+                          ],
+                        ),
+                      ],
+                    ),
+                    const SizedBox(height: 16),
+                    Row(
+                      children: [
+                        Image.asset(
+                          "assets/images/playlists/${SpotifyPlaylistConstants.PlaylistsAssetPath[6]}",
+                          width: 50,
+                          height: 50,
+                        ),
+                        const SizedBox(width: 16.0),
+                        Column(
+                          mainAxisAlignment: MainAxisAlignment.start,
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(
+                              SpotifyPlaylistConstants.playlistSinger[6],
+                              style: const TextStyle(
+                                color: Colors.black,
+                                fontSize: 16.0,
+                              ),
+                            ),
+                            Text(
+                              SpotifyPlaylistConstants.playlistTitle[6],
+                              style: const TextStyle(
+                                color: Colors.black,
+                                fontSize: 16.0,
+                              ),
+                            ),
+                          ],
+                        ),
+                      ],
+                    ),
+                    const SizedBox(height: 16),
+                    Row(
+                      children: [
+                        Image.asset(
+                          "assets/images/playlists/${SpotifyPlaylistConstants.PlaylistsAssetPath[7]}",
+                          width: 50,
+                          height: 50,
+                        ),
+                        const SizedBox(width: 16.0),
+                        Column(
+                          mainAxisAlignment: MainAxisAlignment.start,
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(
+                              SpotifyPlaylistConstants.playlistSinger[7],
+                              style: const TextStyle(
+                                color: Colors.black,
+                                fontSize: 16.0,
+                              ),
+                            ),
+                            Text(
+                              SpotifyPlaylistConstants.playlistTitle[7],
+                              style: const TextStyle(
+                                color: Colors.black,
+                                fontSize: 16.0,
+                              ),
+                            ),
+                          ],
+                        ),
+                      ],
+                    ),
+                    const SizedBox(height: 16),
+                  ],
+                ),
+              ),
             ],
           ),
         ),
-
-        //middle UI
       ),
     );
   }

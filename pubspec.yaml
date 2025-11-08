@@ -59,7 +59,7 @@ flutter:
 
   assets:
     - assets/images/
-    - assets/images/playlists
+    - assets/images/playlists/
 
   # To add assets to your application, add an assets section, like this:
   # assets:
