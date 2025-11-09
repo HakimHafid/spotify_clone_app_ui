@@ -6,7 +6,7 @@ class PlaylistBodyWidget extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Expanded(
+    return Flexible(
       child: ListView.separated(
         itemCount: SpotifyPlaylistConstants.songList.length,
         separatorBuilder: (context, index) => const SizedBox(height: 16),
